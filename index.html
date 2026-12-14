@@ -497,7 +497,7 @@ An ordered collection of unique items. [[INFRA]] calls this data structure an
         </dd>
         <dt><dfn data-cite="INFRA#string">string</dfn></dt>
         <dd>
-A sequence of code units, also known as a JavaScript string. Strings are serialized as CBOR
+A sequence of Unicode [=code points=]. Strings are serialized as CBOR
 [=text strings=].
         </dd>
       </dl>
@@ -542,13 +542,13 @@ properties, types, and [=contexts=].
         </dd>
         <dt><dfn data-cite="JSON-LD11#dfn-json-ld-document">JSON-LD document</dfn></dt>
         <dd>
-A serialization of an RDF dataset in JSON-LD. A JSON-LD document is the input of the
+A representation of an RDF dataset in JSON-LD's [=internal representation=]. A JSON-LD document is the input of the
 <a href="#json-ld-to-cbor-ld-encoding-algorithm"></a> and the output of the
 <a href="#cbor-ld-to-json-ld-decoding-algorithm"></a>.
         </dd>
         <dt><dfn data-cite="JSON-LD11#dfn-keyword">keyword</dfn></dt>
         <dd>
-A [=string=] that is specific to JSON-LD, such as `@context`, `@id`, or `@type`.
+A [=string=] that has a special meaning in JSON-LD, such as `@context`, `@id`, or `@type`.
         </dd>
         <dt><dfn data-cite="JSON-LD11#dfn-node-reference">node reference</dfn></dt>
         <dd>
@@ -557,7 +557,7 @@ elsewhere.
         </dd>
         <dt><dfn data-cite="JSON-LD11#dfn-property-scoped-context">property-scoped context</dfn></dt>
         <dd>
-A [=scoped context=] defined by a [=term=] that is used as a property. It applies to the values
+A [=scoped context=] defined for a [=term=] that is used as a property. It applies to the values
 of that property.
         </dd>
         <dt><dfn data-cite="JSON-LD11#dfn-scoped-context">scoped context</dfn></dt>
@@ -630,7 +630,7 @@ CBOR-LD uses tag number 51997 (`0xCB1D`), see <a href="#cbor-tags-for-cbor-ld"><
         </dd>
         <dt><dfn data-cite="RFC8949#section-3.1">text string</dfn></dt>
         <dd>
-A [=data item=] of [=major type=] 3, which contains a string encoded in UTF-8.
+A [=data item=] of [=major type=] 3, which contains a [=string=] encoded in UTF-8.
         </dd>
       </dl>
     </section>
